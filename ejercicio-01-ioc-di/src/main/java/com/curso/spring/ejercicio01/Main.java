@@ -5,7 +5,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.ApplicationContext;
 
 // ============================================================
-// @SpringBootApplication
+// @SpringBootApplication haciendo commit
 // ============================================================
 // Es un atajo que combina 3 anotaciones:
 //   1. @Configuration      → esta clase puede definir beans
